@@ -1,0 +1,139 @@
+
+[
+    {
+        "codigo": "1234567",
+        "senha": "1234",
+        "nome": "Carlos Gabriel",
+        "objetivo": "Força",
+        "treinos": [
+            {
+                "nome": "Treino A - peito, tríceps e ombro",
+                "exercicios": [
+                    {
+                        "nome": "Supino inclinado",
+                        "series": 2,
+                        "repeticoes": "8-10"
+                    },
+                    {
+                        "nome": "Elevação lateral",
+                        "series": 2,
+                        "repeticoes": "8-10"
+                    },
+                    {
+                        "nome": "Tríceps na barra",
+                        "series": 2,
+                        "repeticoes": "8-10"
+                    }
+                ]
+            },
+            {
+                "nome": "Treino B - costas e bíceps",
+                "exercicios": [
+                    {
+                        "nome": "Puxada alta",
+                        "series": 2,
+                        "repeticoes": "8-10"
+                    },
+                    {
+                        "nome": "Remada baixa",
+                        "series": 2,
+                        "repeticoes": "8-10"
+                    },
+                    {
+                        "nome": "Rosca martelo",
+                        "series": 2,
+                        "repeticoes": "8-10"
+                    }
+                ]
+            },
+            {
+                "nome": "Treino C - pernas",
+                "exercicios": [
+                    {
+                        "nome": "Agachamento",
+                        "series": 2,
+                        "repeticoes": "8-10"
+                    },
+                    {
+                        "nome": "Leg press",
+                        "series": 2,
+                        "repeticoes": "8-10"
+                    },
+                    {
+                        "nome": "Mesa flexora",
+                        "series": 2,
+                        "repeticoes": "8-10"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "codigo": "12345678900",
+        "senha": "123456",
+        "nome": "Mariana Oliveira",
+        "objetivo": "Condicionamento físico",
+        "treinos": [
+            {
+                "nome": "Treino A - membros superiores",
+                "exercicios": [
+                    {
+                        "nome": "Supino máquina",
+                        "series": 2,
+                        "repeticoes": "10-12"
+                    },
+                    {
+                        "nome": "Puxada alta",
+                        "series": 2,
+                        "repeticoes": "10-12"
+                    },
+                    {
+                        "nome": "Elevação lateral",
+                        "series": 2,
+                        "repeticoes": "10-12"
+                    }
+                ]
+            },
+            {
+                "nome": "Treino B - membros inferiores",
+                "exercicios": [
+                    {
+                        "nome": "Agachamento",
+                        "series": 2,
+                        "repeticoes": "10-12"
+                    },
+                    {
+                        "nome": "Leg press",
+                        "series": 2,
+                        "repeticoes": "10-12"
+                    },
+                    {
+                        "nome": "Mesa flexora",
+                        "series": 2,
+                        "repeticoes": "10-12"
+                    }
+                ]
+            },
+            {
+                "nome": "Treino C - corpo inteiro",
+                "exercicios": [
+                    {
+                        "nome": "Remada baixa",
+                        "series": 2,
+                        "repeticoes": "10-12"
+                    },
+                    {
+                        "nome": "Cadeira extensora",
+                        "series": 2,
+                        "repeticoes": "10-12"
+                    },
+                    {
+                        "nome": "Supino máquina",
+                        "series": 2,
+                        "repeticoes": "10-12"
+                    }
+                ]
+            }
+        ]
+    }
+]
